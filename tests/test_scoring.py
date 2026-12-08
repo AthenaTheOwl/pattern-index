@@ -16,14 +16,10 @@ def test_score_patterns_locks_checked_in_corpus() -> None:
         "typed-artifact-discipline": 4,
         "voice-lint-as-spec-check": 2,
     }
-    # Relocked 2026-10-03: two applications closed still-open -> worked at their 90-day
-    # reviews, grid-silicon-DEC-GRDS-001 (fixture-scoped) and
-    # mcp-security-lab-DEC-MCPSEC-010 (one real-config corpus). See each file's note.
     assert scorecard.outcome_counts == {
         "abandoned": 2,
         "did-not-work": 2,
-        "still-open": 2,
-        "worked": 9,
+        "worked": 11,
     }
 
 

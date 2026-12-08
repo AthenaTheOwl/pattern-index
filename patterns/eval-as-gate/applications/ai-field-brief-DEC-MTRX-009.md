@@ -4,10 +4,11 @@ source_repo: ai-field-brief
 dec_ref: DEC-MTRX-009
 target_domain: field-briefing
 applied_at: 2026-09-04
-outcome: still-open
-outcome_recorded_at: null
+outcome: worked
+outcome_recorded_at: 2026-12-08
 outcome_evidence:
-  - "Still open; applied 2026-09-04 and needs the 90-day window. At landing, 6,184 cells in 17 files pass and reintroducing one drifted enum value reproduces a single named violation."
+  - "At the 95-day review on December 8, the matrix gate checked 6,581 cells across 39 files. A copy of a W49 cell with an unrecognized extraction mode failed the published schema."
+  - "Evidence revision: https://github.com/AthenaTheOwl/ai-field-brief/tree/ae9373c9c951a97b03d9dee4bbc2ecdec5b617f3"
 ---
 
 ## Narrative

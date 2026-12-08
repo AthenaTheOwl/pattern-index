@@ -1,11 +1,14 @@
 # pattern-index
 
-Fifteen pattern applications across nine repos, with thirteen closed outcome reviews.
-Ten of the fifteen are illustrative seed rows from the v0.1 data report, not observed
-applications. Of the five observed ones, three have closed, and all three held. pattern-index
-files those transfers from the `decisions/` ledgers and then waits ninety days to find
-out which ones survived contact. The miner parses today's sibling ledgers but finds no
-candidates in them yet; see below.
+All five observed pattern applications held at review. The two most recent came
+from AI Field Brief. On December 8, 95 days after the gates landed, an invalid
+extraction mode in a copy of a W49 evidence cell failed schema validation.
+Removing a falsification test from a copy of the issue made the other gate name
+the affected signal. [Matrix review](patterns/eval-as-gate/applications/ai-field-brief-DEC-MTRX-009.md) · [Brief-fields review](patterns/eval-as-gate/applications/ai-field-brief-DEC-PUB-013.md)
+
+The index covers 15 applications across nine repos. Ten are illustrative seed
+rows used to test the workflow. They account for six of the eleven `worked`
+outcomes in the table below.
 
 ## What it does
 
@@ -41,24 +44,23 @@ python -m pattern_index show
 
 ```
 cross-domain pattern index
-15 applications  -  5 patterns  -  9 source repos  -  13 closed reviews
+15 applications  -  5 patterns  -  9 source repos  -  15 closed reviews
 
 pattern                      apps repos worked  outcomes
 --------------------------------------------------------
-eval-as-gate                    5     4      3  worked 3, still-open 2
+eval-as-gate                    5     4      5  worked 5
 typed-artifact-discipline       4     4      3  worked 3, did-not-work 1
 voice-lint-as-spec-check        2     2      2  worked 2
 citation-faithful-extraction    2     2      1  worked 1, did-not-work 1
 dec-then-implement              2     2      0  abandoned 2
 
-finding: of 13 closed reviews, 9/13 transferred and held: citation-faithful-extraction (seed only), eval-as-gate, typed-artifact-discipline, voice-lint-as-spec-check (seed only). 'eval-as-gate' shows the widest reach (4 repos, 5 applications).
+finding: of 15 closed reviews, 11/15 transferred and held: citation-faithful-extraction (seed only), eval-as-gate, typed-artifact-discipline, voice-lint-as-spec-check (seed only). 'eval-as-gate' shows the widest reach (4 repos, 5 applications).
 seed: 10 of 15 applications are illustrative seed rows (provenance: seed-illustrative), not observed applications; they account for 10 closed reviews and 6 worked outcomes in these counts.
 ```
 
 The list is ranked by how many applications each pattern carries, then by how many
-worked; the `repos` column shows reach. The `outcomes` column records the outcome: of
-thirteen closed reviews, nine record a transfer that held. Six of those nine are
-seed rows. The ten applications marked `provenance: seed-illustrative` were written
+worked. The `repos` column shows reach. The ten applications marked
+`provenance: seed-illustrative` were written
 into the v0.1 seed to exercise the workflow: nine of the ten cite DEC ids that do not
 exist in their source repos, nine have `applied_at` dates before the source repo's
 first commit, and four have outcome dates before the file was committed. Treat them
@@ -66,10 +68,11 @@ as worked examples of the format. The five unmarked applications are observed on
 and their outcomes are corpus observations backed by the evidence lines in each file;
 they are not independent proof of every downstream domain claim.
 
-For a date-filtered outcome view, use
-`python -m pattern_index show --as-of 2026-06-30`. Applications dated later are
-excluded; a closed outcome recorded after the cutoff, or without an observation
-date, appears as `still-open`. Default `show` keeps its current-corpus behavior.
+Run `python -m pattern_index show --as-of 2026-12-07` to see the day before
+the two Field Brief reviews. That view has 13 closed reviews and nine `worked`
+outcomes. Both Field Brief gates still appear as `still-open`. The date filter
+excludes later applications and keeps a closed outcome open until it has an
+observation date on or before the cutoff.
 
 This prevents later outcome observations from entering an earlier summary. It
 filters the current files; it cannot recover deleted applications or prior edits.

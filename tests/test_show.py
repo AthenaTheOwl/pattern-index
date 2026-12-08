@@ -11,6 +11,8 @@ def test_render_summarizes_checked_in_corpus() -> None:
     assert "15 applications" in output
     assert "5 patterns" in output
     assert "9 source repos" in output
+    assert "15 closed reviews" in output
+    assert "11/15 transferred and held" in output
     # the worked transfer patterns must surface in the finding line
     assert "eval-as-gate" in output
     assert "typed-artifact-discipline" in output
@@ -74,12 +76,28 @@ def test_rank_orders_by_applications_then_worked() -> None:
         "eval-as-gate",
         "typed-artifact-discipline",
     ]
-    # typed-artifact-discipline has the widest source-repo reach after the new mining pass
     top = rows[0]
     assert top.applications == 5
-    # Relocked 2026-10-03: mcp-security-lab-DEC-MCPSEC-010 closed worked at its 90-day
-    # review, taking eval-as-gate's worked count from 2 to 3.
-    assert top.worked == 3
+    assert top.repos == 4
+    assert top.worked == 5
+
+
+def test_field_brief_outcomes_appear_on_the_recorded_review_date() -> None:
+    corpus = Path("patterns")
+    decisions = {"DEC-MTRX-009", "DEC-PUB-013"}
+    for cutoff, expected in (
+        (date(2026, 12, 7), "still-open"),
+        (date(2026, 12, 8), "worked"),
+    ):
+        outcomes = {
+            app.dec_ref: app.outcome for app in load_applications(corpus, cutoff)
+            if app.source_repo == "ai-field-brief" and app.dec_ref in decisions
+        }
+        assert outcomes == {decision: expected for decision in decisions}
+
+    previous = render(corpus, date(2026, 12, 7))
+    assert "13 closed reviews" in previous
+    assert "9/13 transferred and held" in previous
 
 
 def test_render_handles_empty_corpus(tmp_path: Path) -> None:

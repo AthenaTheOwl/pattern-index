@@ -4,10 +4,11 @@ source_repo: ai-field-brief
 dec_ref: DEC-PUB-013
 target_domain: field-briefing
 applied_at: 2026-09-04
-outcome: still-open
-outcome_recorded_at: null
+outcome: worked
+outcome_recorded_at: 2026-12-08
 outcome_evidence:
-  - "Still open; applied 2026-09-04 and needs the 90-day window. At landing, two briefs pass, fifteen legacy briefs are named in LEGACY_BRIEFS, and removing 2026-W34 from that set reproduces 38 violations."
+  - "At the 95-day review on December 8, the brief-fields gate checked 18 issues and exempted 12 named legacy issues. Removing the first W49 falsification test from a temporary copy produced a violation naming the affected signal."
+  - "Evidence revision: https://github.com/AthenaTheOwl/ai-field-brief/tree/ae9373c9c951a97b03d9dee4bbc2ecdec5b617f3"
 ---
 
 ## Narrative
