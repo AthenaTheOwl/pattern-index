@@ -1,6 +1,6 @@
-# Tasks — Foundation
+# Tasks: Foundation
 
-## PR 0002 — schema, taxonomy seed, miner skeleton
+## PR 0002: schema, taxonomy seed, miner skeleton
 
 - [ ] Write `schemas/pattern_application.schema.json` matching
       R-PIX-001.
@@ -15,7 +15,7 @@
       `scripts/validate_outcomes.py`.
 - [ ] Add `pyproject.toml`.
 
-## PR 0003 — first real mining pass and retro skeleton
+## PR 0003: first real mining pass and retro skeleton
 
 - [ ] Run miner against `procurement-negotiation-lab/decisions/`.
 - [ ] Hand-promote UNASSIGNED entries into real pattern_ids.
@@ -25,7 +25,7 @@
 - [ ] Write `tests/test_validate_outcomes.py` covering the 90-day
       cliff.
 
-## PR 0004 — first quarterly retro
+## PR 0004: first quarterly retro
 
 - [ ] Mine three more repos (`ai-field-brief`,
       `trace-to-eval-harness`, `chip-supply-chain-map`).

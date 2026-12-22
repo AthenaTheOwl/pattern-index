@@ -1,4 +1,4 @@
-# Acceptance — v0 Foundation
+# Acceptance: v0 Foundation
 
 "v0 done" means the miner walks a real portfolio repo, emits typed
 candidate entries, a human can promote them to real pattern IDs, and
@@ -33,7 +33,7 @@ python -m pattern_index retro \
 - `patterns/_taxonomy.yaml` with at least 5 hand-curated IDs.
 - At least 10 mined applications under `patterns/` from at least
   three different source repos.
-- `patterns/2026-Q3-retro.md` — the first real quarterly retro.
+- `patterns/2026-Q3-retro.md`: the first real quarterly retro.
 - `decisions/DEC-PIX-001-taxonomy-curation-policy.md`.
 
 ## Out of scope for v0

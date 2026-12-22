@@ -1,4 +1,4 @@
-# AGENTS.md — pattern-index
+# AGENTS.md: pattern-index
 
 Operating contract for AI agents working in this repo. Conventions
 match the rest of the AthenaTheOwl portfolio.

@@ -1,4 +1,4 @@
-# Pattern Index Retro - 2026-Q2
+# Pattern Index Retro: 2026-Q2
 
 ## Summary
 

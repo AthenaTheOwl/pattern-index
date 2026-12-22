@@ -1,4 +1,4 @@
-# Tasks - v0.1 Data Report
+# Tasks: v0.1 Data Report
 
 - [x] Add `STATUS.md` with the required factory headings.
 - [x] Add product brief and system map docs.
