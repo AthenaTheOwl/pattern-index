@@ -31,4 +31,4 @@ run on fixtures, so this says the discipline holds, not that the realness score 
 real ERCOT energization. Closing it `worked` on fixture evidence is a judgement call; the
 alternative reading is `abandoned`, since the application has not advanced since June and
 is waiting on a human to accept ERCOT's API terms. It is recorded as `worked` because
-nothing about the pattern failed - what stopped was the data access upstream of it.
+nothing about the pattern failed. What stopped was the data access upstream of it.

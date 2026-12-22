@@ -1,4 +1,4 @@
-# DEC-PIX-001 - Taxonomy curation policy
+# DEC-PIX-001: Taxonomy curation policy
 
 ---
 id: DEC-PIX-001

@@ -1,4 +1,4 @@
-# Requirements - v0.1 Data Report
+# Requirements: v0.1 Data Report
 
 Brand prefix: PIX.
 

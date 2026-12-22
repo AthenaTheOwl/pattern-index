@@ -22,7 +22,7 @@ directory, finds the ones that borrow a principle from another domain or cite a 
 decision from another repo, and files each as a pattern application. Then it adds the
 field nobody writes upfront: the outcome, ninety days later. A pattern with two
 applications and no closed reviews is a hunch. A pattern that transferred twice and
-held both times is a rule. The mining is static analysis of DEC record fields — no model
+held both times is a rule. The mining is static analysis of DEC record fields, no model
 in the loop for that step.
 
 Today that mining finds nothing in the sibling ledgers. The miner parses their records,
@@ -98,11 +98,11 @@ branch `main`, main file `streamlit_app.py`.
 The corpus is mined out of the sibling ledgers and fed back to the control plane:
 
 - [procurement-negotiation-lab](https://github.com/AthenaTheOwl/procurement-negotiation-lab)
-  — the richest DEC ledger, and the first one worth mining.
+  (the richest DEC ledger, and the first one worth mining).
 - [supplier-risk-rag-agent](https://github.com/AthenaTheOwl/supplier-risk-rag-agent)
-  — where the eval-discipline patterns started before they crossed over.
+  (where the eval-discipline patterns started before they crossed over).
 - [ai-field-brief](https://github.com/AthenaTheOwl/ai-field-brief)
-  — origin of the voice-and-traceability patterns.
+  (origin of the voice-and-traceability patterns).
 - Any CDCP / control-plane app consumes the mined corpus as principle-to-application
   data to learn from.
 
